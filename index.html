@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Student Registration Form</title>
+  <style>
+    body { font-family: Arial; background: #f2f2f2; }
+    .form-container { width: 350px; margin: 50px auto; background: #fff; padding: 20px; border-radius: 8px; box-shadow: 0 0 10px #ccc; }
+    h2 { text-align: center; }
+    input, select { width: 100%; padding: 8px; margin: 8px 0; border: 1px solid #ccc; border-radius: 5px; }
+    button { width: 100%; background: #4CAF50; color: #fff; padding: 10px; border: none; border-radius: 5px; }
+    button:hover { background: #45a049; }
+  </style>
+</head>
+<body>
+<div class="form-container">
+  <h2>Student Registration</h2>
+  <form id="studentForm">
+    <input type="text" id="name" placeholder="Full Name" required>
+    <input type="email" id="email" placeholder="Email" required>
+    <input type="number" id="age" placeholder="Age" required>
+    <select id="course" required>
+      <option value="">Select Course</option>
+      <option value="Computer Science">Computer Science</option>
+      <option value="Mathematics">Mathematics</option>
+      <option value="Physics">Physics</option>
+    </select>
+    <button type="submit">Register</button>
+  </form>
+</div>
+
+<script>
+document.getElementById("studentForm").addEventListener("submit", function(e){
+  e.preventDefault();
+  let name = document.getElementById("name").value;
+  let email = document.getElementById("email").value;
+  let course = document.getElementById("course").value;
+
+  alert("Registration Successful!\nName: " + name + "\nEmail: " + email + "\nCourse: " + course);
+});
+</script>
+</body>
+</html>
